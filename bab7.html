@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Materi Pembelajaran - Bab 6</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism.css">
+</head>
+<body>
+  <header>
+    <h1>Bab 6. Fungsi Lambda dan Tipe Data Koleksi</h1>
+  </header>
+
+  <div class="container">
+    <h2>Pokok Bahasan</h2>
+    <p>Pembahasan materi dalam praktikum ini mencakup:</p>
+    <ul>
+      <li>Fungsi Lambda</li>
+      <li>Tipe Data Dictionary</li>
+      <li>Tipe Data Tupple</li>
+      <li>Tipe Data Set</li>
+    </ul>
+
+    <h2>Tujuan Praktikum</h2>
+    <p>Dengan terlaksananya praktikum ini mahasiswa diharapkan dapat:</p>
+    <ul>
+      <li>Mengenal berbagai jenis tipe data koleksi dan kegunaannya.</li>
+      <li>Mengenal fungsi lambda.</li>
+      <li>Mampu mengimplementasikan fungsi lambda dan tipe data koleksi sesuai kebutuhan.</li>
+    </ul>
+
+    <h2>Dasar Teori</h2>
+    <h3>Fungsi Lambda</h3>
+    <p>Fungsi lambda di Python adalah fungsi anonim (tanpa nama) berukuran 
+	kecil yang didefinisikan dengan kata kunci lambda, menerima satu atau lebih argumen, 
+	dan hanya berisi satu ekspresi yang hasilnya dikembalikan secara otomatis tanpa perlu 
+	return.</p>
+
+<p><b>Baca referensi berikut untuk memahami mater lebih lanjut</b></p>
+<p>
+  <ul>
+    <li><a href="https://www-geeksforgeeks-org.translate.goog/python/python-lambda-anonymous-functions-filter-map-reduce/?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc&_x_tr_hist=true">Geeks for Geeks</a></li>
+    <li><a href="https://www-w3schools-com.translate.goog/python/python_lambda.asp?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=tc">W3schools</a></li>
+  </ul>
+</p>
+
+
+    <h3>Tipe Data Dictionary</h3>
+    <p>Dictionary Python berbeda dengan List ataupun Tuple. Karena setiap urutanya berisi key dan value. Setiap key dipisahkan dari value-nya oleh titik dua (:), item dipisahkan oleh koma, dan semuanya tertutup dalam kurung kurawal. Dictionary kosong tanpa barang ditulis hanya dengan dua kurung kurawal, seperti ini: {}.
+
+Nilai kamus bisa berupa tipe apa pun, namun key harus berupa tipe data yang tidak berubah seperti string, angka, atau tupel.</p>
+
+<p><b>Baca referensi berikut untuk memahami mater lebih lanjut</b></p>
+<p>
+  <ul>
+    <li><a href="https://www.geeksforgeeks.org/python/python-dictionary/">Geeks for Geeks</a></li>
+    <li><a href="https://www.w3schools.com/python/python_dictionaries.asp">W3schools</a></li>
+	<li><a href="https://belajarpython.com/tutorial/dictionary-python/">Belajar Python</a></li>
+  </ul>
+</p>
+
+    <h3>Tipe Data Set</h3>
+    <p>Tipe data set di Python adalah kumpulan elemen yang unik (tanpa duplikat) dan tidak berurutan (unordered), ditulis menggunakan kurung kurawal {} atau fungsi set()</p>
+<p><b>Karakteristik Utama Set</b></p>
+<p>
+<ul>
+<li>Tanpa duplikasi: Jika ada nilai yang sama dimasukkan, otomatis hanya disimpan satu kali.</li>
+<li>Tidak berurutan & tanpa indeks: Posisi elemen tidak tetap dan tidak bisa diakses pakai indeks seperti set[0] atau slicing.</li>
+<li>Elemen immutable: Isi set hanya bisa menampung tipe data yang tidak bisa diubah (seperti angka, string, atau tuple), bukan list atau dictionary.</li>
+<li>Set-nya sendiri mutable: Kamu bisa menambah atau menghapus elemen setelah set dibuat.</li>
+</ul>
+</p>
+
+<p><b>Baca referensi berikut untuk memahami mater lebih lanjut</b></p>
+<p>
+  <ul>
+    <li><a href="https://www.geeksforgeeks.org/python/sets-in-python/">Geeks for Geeks</a></li>
+    <li><a href="https://www.w3schools.com/python/python_sets.asp">W3schools</a></li>
+  </ul>
+</p>
+
+
+    <h3>Tipe Data Tuple</h3>
+    <p>Tuple di Python adalah tipe data koleksi yang berurutan (ordered) dan tidak dapat diubah (immutable) setelah dibuat. Biasanya ditulis dengan tanda kurung biasa () dan bisa menampung berbagai tipe data serta nilai duplikat
+	</p>
+<p><b>Karakteristik dan Operasi Dasar</b></p>
+<p>
+<ul>
+<li>Immutable: Elemen tidak bisa diubah, ditambah, atau dihapus satu per satu setelah dibuat.</li>
+<li>Indeks & Slicing: Indeks dimulai dari 0, mendukung slicing, keanggotaan (in), dan penggabungan (+).</li>
+<li>Unpacking: Memecah isi tuple ke beberapa variabel sekaligus, contoh: x, y = (10, 20).</li>
+<li>Method bawaan: Hanya punya dua method, yaitu .count(nilai) untuk menghitung kemunculan dan .index(nilai) untuk mencari posisi indeks pertama.</li>
+</ul>
+</p>
+
+<p><b>Baca referensi berikut untuk memahami mater lebih lanjut</b></p>
+<p>
+  <ul>
+    <li><a href="https://www.geeksforgeeks.org/python/python-tuples/">Geeks for Geeks</a></li>
+    <li><a href="https://www.w3schools.com/python/python_tuples.asp">W3schools</a></li>
+  </ul>
+</p>
+
+    <h2>Instruksi Praktikum</h2>
+    <p>
+      <ol>
+        <li>Dalam setiap pertemuan, praktikum didampingi oleh satu asisten lab. Setiap pertanyaan seputar materi dan pelaksanaan dapat ditanyakan ke asisten lab.</li>
+        <li>Pelajari dengan betul-betul setiap contoh dalam percobaan, apa kegunaan setiap sintaks dan bagaimana jalannya program.</li>
+        <li>Untuk setiap percobaan, tulislah dalam laporan bagaimana alur logikanya.</li>
+        <li>Untuk setiap soal latihan dan tugas, jawablah dengan menjelaskan alur logika penyelesaian dan implementasinya dalam program.</li>
+        <li>Susun dalam laporan per bab, dikumpulkan H+7 setelah praktikum. Pengumpulan di google drive akan dinilai langsung oleh Dosen pengampu dibantu Asisten Lab.</li>
+      </ol>
+    </p>
+    
+    <h2>Percobaan</h2>
+    <p><b>Percobaan 1: Daftar Belanja</b></p>
+	<p>Diberikan ["apel", "jeruk", "apel", "mangga", "jeruk", "apel"]. Tampilkan daftar item tanpa duplikat dan jumlah kemunculan tiap item.</p>
+    <div class="code-container">
+      <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+      <pre><code id="71" class="language-python"></code></pre>
+    </div>
+    <p><b>Output Program:</b></p>
+    <div class="code-container">
+      <pre><code class="language-python">apel 3, jeruk 2, mangga 1.</code></pre>
+    </div>
+
+    <p><b>Percobaan 2: Suhu Mingguan</b></p>
+	<p>Diberikan tuple (31, 33, 29, 34, 32, 30, 33). Cari suhu tertinggi, terendah, rata-rata, dan jumlah hari dengan suhu di atas rata-rata.</p>
+    <div class="code-container">
+      <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+      <pre><code id="72" class="language-python"></code></pre>
+    </div>
+    <p><b>Output Program:</b></p>
+    <div class="code-container">
+      <pre><code class="language-python">34, 29, 31.71, 4 hari.</code></pre>
+    </div>
+
+    <p><b>Percobaan 3: Hobi Dua Sahabat</b></p>
+    <p>ani = {"membaca", "renang", "musik"} dan budi = {"musik", "futsal", "membaca"}. Tampilkan hobi yang sama, hobi yang hanya dimiliki Ani, dan gabungan seluruh hobi.</p>
+	<div class="code-container">
+      <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+      <pre><code id="73" class="language-python"></code></pre>
+    </div>
+
+
+    <p><b>Percobaan 4: Buku Telepon</b></p>
+	<p>Buat program dengan dictionary untuk menambah, mencari, mengubah, dan menghapus kontak. Tampilkan pesan jika nama tidak ditemukan.</p>
+    <div class="code-container">
+      <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+      <pre><code id="74" class="language-python"></code></pre>
+    </div>
+
+
+    <h2>Latihan</h2>
+    <p><b>Latihan 1. Inventaris Toko</b></p>
+    <p>barang = {"pensil": (2000, 50), "buku": (5000, 20), "penghapus": (1000, 5)} dengan format (harga, stok). Hitung total nilai inventaris dan tampilkan barang dengan stok di bawah 10.</p>
+
+    <p><b>Latihan 2. Analisis Kalimat</b></p>
+    <p>Dari kalimat "saya suka python dan saya suka belajar python setiap hari", hitung total kata, jumlah kata unik, dan 3 kata yang paling sering muncul.</p>
+
+    <p><b>Latihan 3: Pengelompokan Siswa</b></p>
+    <p>Ubah [("Andi", "XA"), ("Budi", "XB"), ("Citra", "XA"), ("Dewi", "XB"), ("Eka", "XC")] menjadi dictionary {kelas: [nama]}. Tampilkan kelas dengan anggota kurang dari 2.</p>
+	
+	<p><b>Latihan 4: Pemesanan Kursi Bioskop</b></p>
+    <p>Studio berukuran 3 baris × 5 kolom. Kursi terisi adalah {(1,2), (2,3)}. Proses pesanan [(1,1), (1,2), (3,5), (4,1)], lalu tampilkan status tiap pesanan (berhasil, sudah terisi, atau tidak valid) dan denah akhir studio.</p>
+
+
+    <h2>Tugas</h2>
+    <p><b>Tugas 1. Analisis Pola Belanja</b></p>
+    <p>Transaksi: [{"roti","susu"}, {"roti","selai"}, {"susu","roti","kopi"}, {"kopi","susu"}]. Cari pasangan barang yang paling sering dibeli bersamaan. Gunakan dictionary dengan key berupa tuple atau frozenset.</p>
+
+
+    <p><b>Tugas 2. Menengah (Mengurutkan Data Bertingkat).<b></p>
+	<div class="code-container">
+      <pre><code id="d1" class="language-python"></code></pre>
+    </div>
+	<p>Urutkan berdasarkan kategori (A–Z), lalu harga (termahal ke termurah), menggunakan sorted() dan lambda.
+<br>Cari produk termurah menggunakan min() dan lambda.</p>
+
+    <p><b>Tugas 3. Lanjutan (Pipeline Data Transaksi)</b></p>
+    <div class="code-container">
+      <pre><code id="d2" class="language-python"></code></pre>
+    </div>
+	<p>Gunakan filter(), map(), reduce(), sorted(), dan lambda tanpa perulangan for atau while untuk:
+<br>- Mengambil transaksi yang lunas saja.
+<br>- Menghitung subtotal tiap transaksi, dengan diskon 10% jika subtotal minimal Rp100.000.
+<br>-Menjumlahkan total belanja tiap pelanggan ke dalam dictionary.
+<br>-Mengurutkan pelanggan dari total terbesar dan menghitung total pendapatan.</p>
+
+
+    <div class="nav-container">
+      <a href="index.html" class="nav-btn">Daftar Bab</a>
+      <a href="bab5.html" class="nav-btn">Bab Sebelumnya</a>
+      <a href="bab1.html" class="nav-btn">Bab Selanjutnya</a>
+    </div>
+
+  </div>
+
+   <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+<script>
+function loadCode(fileName, elementId) {
+  fetch(fileName)
+    .then(res => res.text())
+    .then(code => {
+      const el = document.getElementById(elementId);
+      el.textContent = code;
+      Prism.highlightElement(el);
+    })
+    .catch(err => console.error('Gagal memuat file:', err));
+}
+
+// memuat file langsung dari folder /codes/
+loadCode('codes/71.txt', '71');
+loadCode('codes/72.txt', '72');
+loadCode('codes/73.txt', '73');
+loadCode('codes/74.txt', '74');
+loadCode('codes/d1.txt', 'd1');
+loadCode('codes/d2.txt', 'd2');
+
+  </script>
+</body>
+</html>
