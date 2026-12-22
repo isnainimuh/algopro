@@ -1,0 +1,4 @@
+# (nama, kategori, harga)
+produk = [("Mouse", "Aksesori", 75000), ("Laptop", "Elektronik", 7500000),
+          ("Keyboard", "Aksesori", 200000), ("Monitor", "Elektronik", 1800000),
+          ("Flashdisk", "Aksesori", 60000)]

@@ -1,0 +1,24 @@
+def soal_4():
+    kontak = {}
+    while True:
+        pilih = input("1.Tambah 2.Cari 3.Ubah 4.Hapus 5.Keluar: ")
+        if pilih == "5":
+            break
+        if pilih not in ("1", "2", "3", "4"):
+            print("Pilihan tidak valid")
+            continue
+        nama = input("Nama: ")
+        if pilih == "1":
+            if nama in kontak:
+                print("Nama sudah ada")
+            else:
+                kontak[nama] = input("Nomor: ")
+        elif nama not in kontak:
+            print("Nama tidak ditemukan")
+        elif pilih == "2":
+            print(kontak[nama])
+        elif pilih == "3":
+            kontak[nama] = input("Nomor baru: ")
+        else:
+            del kontak[nama]
+            print("Kontak dihapus")

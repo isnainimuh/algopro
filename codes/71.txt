@@ -1,0 +1,8 @@
+from collections import Counter, deque
+from itertools import combinations
+ 
+ 
+def soal_1():
+    belanja = ["apel", "jeruk", "apel", "mangga", "jeruk", "apel"]
+    for item, jumlah in Counter(belanja).items():
+        print(item, jumlah)

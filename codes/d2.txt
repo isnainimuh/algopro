@@ -1,0 +1,4 @@
+# (pelanggan, jumlah, harga_satuan, status)
+transaksi = [("Andi", 2, 40000, "lunas"), ("Budi", 3, 50000, "lunas"),
+             ("Andi", 1, 120000, "lunas"), ("Citra", 5, 30000, "batal"),
+             ("Budi", 1, 20000, "lunas"), ("Citra", 2, 45000, "lunas")]

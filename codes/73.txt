@@ -1,0 +1,6 @@
+def soal_3():
+    ani = {"membaca", "renang", "musik"}
+    budi = {"musik", "futsal", "membaca"}
+    print("Sama:", sorted(ani & budi))
+    print("Hanya Ani:", sorted(ani - budi))
+    print("Gabungan:", sorted(ani | budi))

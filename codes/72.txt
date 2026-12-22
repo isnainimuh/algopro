@@ -1,0 +1,7 @@
+def soal_2():
+    suhu = (31, 33, 29, 34, 32, 30, 33)
+    rata = sum(suhu) / len(suhu)
+    print("Tertinggi:", max(suhu))
+    print("Terendah:", min(suhu))
+    print(f"Rata-rata: {rata:.2f}")
+    print("Hari di atas rata-rata:", sum(s > rata for s in suhu))
